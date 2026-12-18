@@ -3,6 +3,8 @@
 [![make.fun bounty](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![GitHub repo](https://img.shields.io/badge/GitHub-Cube--666%2Fcat--out--of--office--2-181717?logo=github)](https://github.com/Cube-666/cat-out-of-office-2)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Cube-666/cat-out-of-office-2/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![make.fun reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Cube-666/cat-out-of-office-2/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 The out-of-office auto-reply a cat sets up while its owner is on
 vacation — one short, deadpan line, written by `main.py` to
